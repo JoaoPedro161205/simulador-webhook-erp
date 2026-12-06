@@ -1,0 +1,26 @@
+{
+  "id_pedido": "98765",
+  "data_criacao": "2026-05-10T18:00:00Z",
+  "status": "pago",
+  "cliente": {
+    "nome": "João Pedro",
+    "documento": "11122233344",
+    "email": "jp@emailficticio.com"
+  },
+  "itens": [
+    {
+      "sku": "DIF-ESC-01",
+      "nome": "Difusor de Escapamento Esportivo",
+      "quantidade": 1,
+      "preco_unitario": 350.00
+    },
+    {
+      "sku": "FILT-IN-02",
+      "nome": "Filtro de Ar Inbox",
+      "quantidade": 1,
+      "preco_unitario": 120.00
+    }
+  ],
+  "frete": 35.50,
+  "total": 505.50
+}
